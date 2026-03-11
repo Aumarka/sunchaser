@@ -1,0 +1,50 @@
+.wrap {
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.map {
+  height: 420px;
+  width: 100%;
+  background: var(--bg-deep);
+}
+
+.hint {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 999;
+  background: rgba(6, 8, 15, 0.75);
+  backdrop-filter: blur(12px);
+  padding: 7px 14px;
+  border-radius: 10px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-dim);
+  pointer-events: none;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.coords {
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+  z-index: 999;
+  background: rgba(6, 8, 15, 0.8);
+  backdrop-filter: blur(12px);
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--gold);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+@media (max-width: 540px) {
+  .map {
+    height: 320px;
+  }
+}

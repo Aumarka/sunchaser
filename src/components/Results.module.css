@@ -1,0 +1,165 @@
+.results {
+  animation: fadeUp 0.5s ease;
+}
+
+.card {
+  background: var(--bg-card);
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  padding: 26px;
+  margin-bottom: 16px;
+  transition: border-color 0.3s;
+}
+.card:hover { border-color: var(--border-hover); }
+
+.sectionLabel {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 3.5px;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  margin-bottom: 18px;
+}
+
+/* Badge */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  margin-bottom: 18px;
+}
+.badgeLive {
+  background: rgba(50, 205, 50, 0.08);
+  border: 1px solid rgba(50, 205, 50, 0.15);
+  color: rgba(50, 205, 50, 0.7);
+}
+.badgeSim {
+  background: rgba(255, 170, 80, 0.06);
+  border: 1px solid rgba(255, 170, 80, 0.1);
+  color: var(--text-dim);
+}
+.badgeDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.badgeLive .badgeDot {
+  background: limegreen;
+  animation: pulse 2s infinite;
+}
+.badgeSim .badgeDot {
+  background: rgba(255, 170, 80, 0.5);
+}
+
+/* Rating */
+.ratingRow {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+.ratingNumber {
+  margin-left: 10px;
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--gold);
+}
+.ratingDesc {
+  font-size: 14px;
+  line-height: 1.75;
+  color: rgba(255, 210, 170, 0.55);
+  margin-top: 14px;
+  font-weight: 300;
+}
+
+/* Palette */
+.paletteRow { display: flex; gap: 10px; flex-wrap: wrap; }
+.swatch { text-align: center; }
+.swatchColor {
+  width: 54px; height: 54px; border-radius: 13px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: transform 0.2s;
+}
+.swatchColor:hover { transform: scale(1.08); }
+.swatchLabel {
+  font-family: var(--font-mono);
+  font-size: 9px; color: var(--text-dimmer); margin-top: 6px;
+}
+.colorTags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.colorTag {
+  padding: 5px 14px; border-radius: 20px;
+  background: rgba(255, 170, 80, 0.06);
+  border: 1px solid rgba(255, 170, 80, 0.1);
+  font-size: 12px; color: rgba(255, 210, 170, 0.6);
+}
+
+/* Time cards */
+.timeGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.timeCard {
+  background: var(--bg-card);
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  padding: 20px 14px;
+  text-align: center;
+  transition: border-color 0.3s;
+}
+.timeCard:hover { border-color: var(--border-hover); }
+.bearingCard { grid-column: 1 / -1; }
+.timeMsg {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: var(--warm);
+}
+.timeIcon { font-size: 24px; margin-bottom: 6px; }
+.timeLabel {
+  font-family: var(--font-mono);
+  font-size: 9px; letter-spacing: 2px; text-transform: uppercase;
+  color: var(--text-dim); margin-bottom: 8px;
+}
+.timeValue {
+  font-family: var(--font-mono);
+  font-size: 20px; font-weight: 500; color: var(--gold);
+}
+.timeSub { font-size: 11px; color: var(--text-dimmer); margin-top: 5px; }
+.timeTz {
+  font-size: 10px; color: var(--text-dimmer); margin-top: 3px;
+  font-family: var(--font-mono);
+}
+
+/* Atmosphere */
+.atmoGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.atmoLabel {
+  font-family: var(--font-mono);
+  font-size: 10px; letter-spacing: 1.5px;
+  color: var(--text-dim); margin-bottom: 5px;
+}
+.atmoValue {
+  font-family: var(--font-display);
+  font-size: 22px; font-weight: 600; color: var(--text);
+}
+.atmoSub { font-size: 11px; color: var(--text-dimmer); margin-top: 3px; }
+
+/* Disclaimer */
+.disclaimer {
+  margin-top: 20px; padding: 16px; border-radius: 12px;
+  background: rgba(255, 170, 80, 0.02);
+  border: 1px solid rgba(255, 170, 80, 0.04);
+  font-family: var(--font-mono);
+  font-size: 11px; color: var(--text-dimmer); line-height: 1.65;
+}
+
+@media (max-width: 540px) {
+  .timeGrid { grid-template-columns: 1fr; }
+  .atmoGrid { grid-template-columns: 1fr; }
+}
